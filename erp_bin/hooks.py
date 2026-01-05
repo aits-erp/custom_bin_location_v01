@@ -241,4 +241,12 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
+doc_events = {
+    "Stock Entry": {
+        "before_submit": "erp_bin.stock.bin_stock_entry.validate_stock_entry",
+        "on_submit": "erp_bin.stock.bin_stock_entry.on_submit_stock_entry",
+        "on_cancel": "erp_bin.stock.bin_stock_entry.on_cancel_stock_entry",
+    }
+}
+
 
